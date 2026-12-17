@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tem projeto fechado esperando quem execute?</title>
+<meta name="description" content="Eu entro como execução, sob a sua marca, sem falar com o seu cliente. Escopo e preço fechados; entrego em 3 a 7 dias.">
+<style>
+:root {
+  --bg: #FAFAF7;
+  --ink: #111;
+  --accent: #1C3F2E;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+}
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+section { border-top: 1px solid var(--accent); padding: 36px 0; }
+section:first-of-type { border-top: 0; padding-top: 8px; }
+h1 {
+  font-size: clamp(2rem, 8vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0 0 16px;
+}
+h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin: 0 0 18px;
+}
+h3 { font-size: 1.1rem; line-height: 1.3; margin: 0 0 4px; }
+p { margin: 0 0 12px; }
+.lead { font-size: 1.15rem; }
+.sub { color: var(--accent); font-weight: 600; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+.btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 14px 24px;
+  background: var(--accent);
+  color: var(--bg);
+  border-radius: 2px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.btn:focus-visible, .fixo:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.prova { margin: 0 0 28px; }
+.prova:last-of-type { margin-bottom: 0; }
+.slot {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--accent);
+  border-radius: 2px;
+  background: var(--bg);
+}
+figcaption {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  padding-top: 8px;
+}
+figcaption strong { display: block; font-weight: 700; }
+ol.como { margin: 0; padding-left: 1.2em; }
+ol.como li { margin: 0 0 10px; }
+.pacote { border-bottom: 1px solid var(--accent); padding: 14px 0; }
+.pacote:last-of-type { border-bottom: 0; }
+.pacote .preco { margin: 0; }
+.nota { margin-top: 16px; }
+.objecao { margin: 0 0 20px; }
+.objecao:last-of-type { margin-bottom: 0; }
+.fixo { display: none; }
+footer {
+  border-top: 1px solid var(--accent);
+  padding-top: 20px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 0.8rem;
+}
+footer p { margin: 0; }
+@media (max-width: 700px) {
+  .wrap { padding-bottom: 96px; }
+  .fixo {
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 14px 16px;
+    background: var(--accent);
+    color: var(--bg);
+    text-align: center;
+    font-weight: 700;
+    text-decoration: none;
+  }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <section aria-labelledby="hero-t">
+    <h1 id="hero-t">Tem projeto fechado esperando quem execute?</h1>
+    <p class="lead">Eu entro como execução, sob a sua marca, sem falar com o seu cliente. Escopo e preço fechados; entrego em <span class="mono">3 a 7 dias</span>.</p>
+    <p class="sub">Automação quebra. A diferença é quem descobre primeiro: você, não o seu cliente.</p>
+    <a class="btn" href="">WhatsApp</a>
+  </section>
+
+  <section aria-labelledby="prova-t">
+    <p class="lead" id="prova-t">Eu sou o meu primeiro cliente: automatizei a minha operação inteira — é a mesma coisa que eu faço na sua.</p>
+
+    <!-- slot 1: trocar a div.slot por <img src="..." alt="Painel único"> -->
+    <figure class="prova">
+      <div class="slot" role="img" aria-label="Espaço reservado para imagem ou vídeo: Painel único"></div>
+      <figcaption><strong>Painel único</strong>painel que cruza dados que hoje ficam espalhados num lugar só.</figcaption>
+    </figure>
+
+    <!-- slot 2: trocar a div.slot por <img src="..." alt="Operação que avisa quando quebra"> -->
+    <figure class="prova">
+      <div class="slot" role="img" aria-label="Espaço reservado para imagem ou vídeo: Operação que avisa quando quebra"></div>
+      <figcaption><strong>Operação que avisa quando quebra</strong>quando um passo falha, o alerta chega antes do seu cliente reclamar; tudo fica em log.</figcaption>
+    </figure>
+
+    <!-- slot 3: trocar a div.slot por <img src="..." alt="Aplicativo próprio"> -->
+    <figure class="prova">
+      <div class="slot" role="img" aria-label="Espaço reservado para imagem ou vídeo: Aplicativo próprio"></div>
+      <figcaption><strong>Aplicativo próprio</strong>instalável no celular, sem loja; construído do zero, do banco de dados à interface.</figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="como-t">
+    <h2 id="como-t">Como funciona sob sua marca</h2>
+    <ol class="como">
+      <li>Você mantém o relacionamento.</li>
+      <li>Eu não falo com o seu cliente.</li>
+      <li>Escopo e preço fechados por projeto.</li>
+      <li>Entrego testado em <span class="mono">3 a 7 dias</span>.</li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="pacotes-t">
+    <h2 id="pacotes-t">Pacotes</h2>
+
+    <article class="pacote">
+      <h3>Atendimento que responde sozinho</h3>
+      <p>WhatsApp/agente respondendo e qualificando.</p>
+      <p class="preco mono">R$2.000–3.500 · ~5 dias úteis · até 20h inclusas</p>
+    </article>
+
+    <article class="pacote">
+      <h3>Processo que não depende de gente</h3>
+      <p>Integração de 3+ sistemas (CRM, planilha, ERP, formulário).</p>
+      <p class="preco mono">R$2.500–5.000 · ~7 dias úteis · até 30h inclusas</p>
+    </article>
+
+    <article class="pacote">
+      <h3>Monitoramento</h3>
+      <p>Alerta de falha, painel, retry, log do que já roda.</p>
+      <p class="preco mono">R$1.500–3.000 · ~3 dias úteis · até 15h inclusas</p>
+    </article>
+
+    <p class="nota mono">Hora avulsa acima do incluso: R$150–300/h. Piso absoluto: R$1.500/projeto.</p>
+    <p class="nota">Incluso em todo pacote: escopo escrito antes de começar; entrega testada com prova de execução; 30 dias de ajuste (ajuste = o que estava no escopo e não funcionou; coisa nova é orçamento novo); código e acessos ficam com você; sem mensalidade.</p>
+    <p class="nota">O que eu não faço: site institucional, app de loja, gestão de tráfego pago, suporte de TI.</p>
+  </section>
+
+  <section aria-labelledby="garantia-t">
+    <h2 id="garantia-t">Garantia</h2>
+    <p>Se no prazo combinado o que está escrito no escopo não estiver funcionando, eu ajusto até funcionar sem cobrar hora. Se eu não conseguir deixar funcionando, você recebe 100% de volta. O prazo conta do dia em que eu recebo os acessos e os dados — atraso do seu lado não conta.</p>
+  </section>
+
+  <section aria-labelledby="agencia-t">
+    <h2 id="agencia-t">Não é agência?</h2>
+    <p>Atendimento, cobrança, relatório e integração — o processo que hoje depende de alguém fazendo na mão.</p>
+    <p>Preço e prazo definidos antes de começar.</p>
+    <p>E avisa quando quebra. A maioria não avisa.</p>
+    <p class="sub">Se você reconhece uma dessas, é pra você.</p>
+    <ul>
+      <li>O pedido chega no WhatsApp e alguém digita no sistema.</li>
+      <li>O relatório do mês é montado juntando planilha de três lugares.</li>
+      <li>A cobrança sai quando alguém lembra.</li>
+      <li>Quando a automação para, você descobre pelo cliente reclamando.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="objecoes-t">
+    <h2 id="objecoes-t">Objeções</h2>
+
+    <div class="objecao">
+      <h3>E se não funcionar com o meu sistema?</h3>
+      <p>Verifico antes de fechar. Se o seu sistema não permitir, eu digo na proposta — não depois de receber.</p>
+    </div>
+
+    <div class="objecao">
+      <h3>E se você não entregar?</h3>
+      <p>A garantia acima: ajusto até funcionar ou devolvo 100%.</p>
+    </div>
+
+    <div class="objecao">
+      <h3>Por que não uma agência?</h3>
+      <p>Agência coloca um gerente de conta entre você e quem faz. Aqui você fala com quem constrói — e o preço é de quem constrói.</p>
+    </div>
+
+    <div class="objecao">
+      <h3>E depois, quem mantém?</h3>
+      <p>O código e os acessos ficam com você. 30 dias de ajuste incluso; depois, hora avulsa só se precisar. Sem mensalidade.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="final-t">
+    <p class="lead" id="final-t">Me manda 3 linhas do processo que trava. Respondo em <span class="mono">24h</span> com o que dá para fazer, o prazo e o preço — antes de qualquer compromisso.</p>
+    <a class="btn" href="">WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>Página feita por mim — 8,8 KB, sem rastreador.</p>
+  </footer>
+
+</main>
+
+<a class="fixo" href="">WhatsApp · resposta em 24h</a>
+</body>
+</html>
