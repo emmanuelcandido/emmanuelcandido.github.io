@@ -58,7 +58,9 @@ h2{font-family:var(--serif);font-variation-settings:"opsz" 100;font-weight:600;f
 h1{font-family:var(--serif);font-variation-settings:"opsz" 144;font-weight:640;font-size:clamp(2.5rem,7.1vw,4.85rem);line-height:1.01;letter-spacing:-.028em;margin:0 0 26px;text-wrap:balance}
 .sublinha{background:linear-gradient(180deg,transparent 64%,rgba(226,93,30,.34) 64%,rgba(226,93,30,.34) 94%,transparent 94%);padding:0 .05em;margin:0 -.05em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hero__lead{font-size:clamp(1.08rem,1.7vw,1.27rem);line-height:1.55;max-width:44ch;margin:0 0 18px;text-wrap:pretty}
-.hero__diferencial{font-weight:500;font-size:clamp(.98rem,1.3vw,1.06rem);line-height:1.5;max-width:42ch;margin:0 0 34px;color:var(--tinta)}
+.hero__diferencial,.hero__porta{font-weight:500;font-size:clamp(.98rem,1.3vw,1.06rem);line-height:1.5;max-width:42ch;color:var(--tinta)}
+.hero__diferencial{margin:0 0 34px}
+.hero__porta{margin:0 0 18px}
 .aster{font-family:var(--serif);color:var(--sinal);font-size:1.5em;line-height:0;vertical-align:-.12em;margin-right:.28em;font-weight:700}
 .acoes{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
 .acoes__nota{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
@@ -201,14 +203,15 @@ footer p{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(-
     <div class="wrap">
       <p class="hero__meta mono reveal">
         <span class="traco" aria-hidden="true"></span>
-        <span class="item">Execução sob sua marca <i aria-hidden="true">·</i></span>
+        <span class="item">Projeto de escopo fechado <i aria-hidden="true">·</i></span>
         <span class="item">3 a 7 dias <i aria-hidden="true">·</i></span>
-        <span class="item">Escopo e preço fechados</span>
+        <span class="item">Preço definido antes de começar</span>
       </p>
       <div class="hero__grid">
         <div class="hero__texto">
           <h1 id="hero-t" class="reveal">Tem projeto fechado <span class="sublinha">esperando quem execute?</span></h1>
           <p class="hero__lead reveal">Eu entro como execução, sob a sua marca, sem falar com o seu cliente. Escopo e preço fechados; entrego em <span class="num">3 a 7 dias</span>.</p>
+          <p class="hero__porta reveal">Não é agência? O mesmo trabalho, direto com quem faz: me manda o processo que trava e eu digo o que dá, o prazo e o preço.</p>
           <p class="hero__diferencial reveal"><span class="aster" aria-hidden="true">*</span>Automação quebra. A diferença é quem descobre primeiro: você, não o seu cliente.</p>
           <div class="acoes reveal">
             <a class="btn" id="cta-hero" href="">
@@ -427,7 +430,7 @@ footer p{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(-
 
   <footer>
     <div class="wrap">
-      <p>Página feita por mim — 89,2 KB, sem rastreador.</p>
+      <p>Página feita por mim — 89,4 KB, sem rastreador.</p>
     </div>
   </footer>
 </main>
