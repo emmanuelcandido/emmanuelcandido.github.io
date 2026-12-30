@@ -54,6 +54,7 @@ h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
 .indice::after{content:"";height:1px;flex:1;background:var(--linha)}
 h2{font-family:var(--serif);font-variation-settings:"opsz" 100;font-weight:600;font-size:clamp(1.9rem,3.9vw,3.05rem);line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
 .tese{font-size:clamp(1.55rem,3.3vw,2.55rem);line-height:1.12;max-width:29ch;font-weight:560}
+.tese__linha{font-size:clamp(1.02rem,1.5vw,1.18rem);line-height:1.55;max-width:52ch;margin-top:20px;font-weight:500}
 
 /* ---------- HERO ---------- */
 .hero{position:relative;padding:clamp(24px,3.4vw,40px) 0 clamp(56px,8vw,100px);overflow:hidden}
@@ -103,13 +104,8 @@ h1{font-family:var(--serif);font-variation-settings:"opsz" 144;font-weight:640;f
 .sec--prova{padding-top:clamp(48px,6.5vw,84px)}
 .provas{display:grid;gap:clamp(34px,4.6vw,54px);margin-top:clamp(30px,4.5vw,50px)}
 .prancha{border:1.5px solid var(--tinta);background:var(--papel-alto);border-radius:2px;box-shadow:var(--sombra);overflow:hidden}
-.prancha img{width:100%;aspect-ratio:16/9;object-fit:cover}
-.slot{aspect-ratio:16/9;position:relative;display:grid;place-items:center;background-image:radial-gradient(rgba(14,33,25,.2) 1px,transparent 1.4px);background-size:22px 22px}
-.slot::after{content:"";position:absolute;inset:14px;border:1px dashed rgba(14,33,25,.28);pointer-events:none}
-.slot__num{font-family:var(--serif);font-variation-settings:"opsz" 144;font-weight:640;font-size:clamp(82px,15vw,186px);line-height:1;letter-spacing:-.04em;color:rgba(18,70,52,.17)}
-.slot__tag,.slot__cap{position:absolute;font-family:var(--mono);font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--tinta-suave);background:var(--papel-alto);padding:2px 7px;line-height:1.5}
-.slot__tag{top:20px;left:22px}
-.slot__cap{bottom:20px;right:22px}
+.prancha img{display:block;width:100%;height:auto}
+.prancha--retrato{max-width:min(100%,320px)}
 .prova figcaption{font-family:var(--mono);font-size:13px;line-height:1.55;padding-top:14px;color:var(--tinta-suave);max-width:76ch}
 .prova figcaption strong{display:block;font-weight:600;font-size:13.5px;color:var(--tinta);letter-spacing:-.005em;margin-bottom:2px}
 
@@ -121,6 +117,10 @@ h1{font-family:var(--serif);font-variation-settings:"opsz" 144;font-weight:640;f
 .como{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--linha)}
 .como li{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:baseline;padding:19px 0;border-top:1.5px solid var(--tinta);font-family:var(--serif);font-weight:520;font-size:clamp(1.22rem,1.9vw,1.58rem);line-height:1.24;letter-spacing:-.012em}
 .como li .n{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--sinal);font-weight:600}
+
+/* ---------- O QUE EU CONSTRUO ---------- */
+.sec--construo{background:var(--papel-alto);border-bottom:1px solid var(--linha)}
+.construo__texto{font-size:clamp(1.05rem,1.5vw,1.17rem);line-height:1.6;max-width:60ch;margin-top:22px}
 
 /* ---------- PACOTES ---------- */
 .pacotes__grid{display:grid;gap:16px;margin-top:clamp(30px,4.5vw,46px)}
@@ -254,41 +254,27 @@ footer p{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(-
     <div class="wrap">
       <div class="cabeca reveal">
         <p class="indice"><b>01</b></p>
-        <h2 id="prova-t" class="tese">Eu sou o meu primeiro cliente: automatizei a minha operação inteira — é a mesma coisa que eu faço na sua.</h2>
+        <h2 id="prova-t" class="tese">Automatizei a minha operação inteira — é a mesma coisa que eu faço na sua.</h2>
+        <p class="tese__linha">A minha operação roda em n8n: 50+ fluxos em produção — com painel, log e alerta.</p>
       </div>
       <div class="provas">
         <figure class="prova reveal">
-          <div class="prancha">
-            <!-- slot 01: trocar a div.slot por <img src="..." alt="Painel único"> -->
-            <div class="slot" role="img" aria-label="Espaço reservado para imagem ou vídeo: Painel único">
-              <span class="slot__tag">Prancha 01 / 03</span>
-              <span class="slot__num" aria-hidden="true">01</span>
-              <span class="slot__cap">captura em preparo · 16:9</span>
-            </div>
+          <div class="prancha prancha--retrato">
+            <img src="prova-01-alerta.jpg" width="306" height="551" loading="lazy" alt="Print do alerta no Telegram: o fluxo Flow 12 — Relatório Semanal de Feedback falhou na 1ª vez, nó Send Report, HTTP 502, com a hora 8:00 AM.">
           </div>
-          <figcaption><strong>Painel único</strong> painel que cruza dados que hoje ficam espalhados num lugar só.</figcaption>
+          <figcaption>quando algo para, o alerta chega com hora e registro</figcaption>
         </figure>
         <figure class="prova reveal">
           <div class="prancha">
-            <!-- slot 02: trocar a div.slot por <img src="..." alt="Operação que avisa quando quebra"> -->
-            <div class="slot" role="img" aria-label="Espaço reservado para imagem ou vídeo: Operação que avisa quando quebra">
-              <span class="slot__tag">Prancha 02 / 03</span>
-              <span class="slot__num" aria-hidden="true">02</span>
-              <span class="slot__cap">captura em preparo · 16:9</span>
-            </div>
+            <img src="prova-02-painel.jpg" width="1280" height="669" loading="lazy" alt="Painel da minha operação em tema escuro: colunas Hoje, Semana, Trimestre e Planejamento de longo prazo com cartões de tarefas, hábitos, caixa e metas.">
           </div>
-          <figcaption><strong>Operação que avisa quando quebra</strong> quando um passo falha, o alerta chega antes do seu cliente reclamar; tudo fica em log.</figcaption>
+          <figcaption>o painel da minha operação — feito do zero</figcaption>
         </figure>
         <figure class="prova reveal">
           <div class="prancha">
-            <!-- slot 03: trocar a div.slot por <img src="..." alt="Aplicativo próprio"> -->
-            <div class="slot" role="img" aria-label="Espaço reservado para imagem ou vídeo: Aplicativo próprio">
-              <span class="slot__tag">Prancha 03 / 03</span>
-              <span class="slot__num" aria-hidden="true">03</span>
-              <span class="slot__cap">captura em preparo · 16:9</span>
-            </div>
+            <img src="prova-03-fluxos.jpg" width="1235" height="471" loading="lazy" alt="Lista de fluxos em produção no n8n, com cartões de fluxo e o rodapé marcando Total 53.">
           </div>
-          <figcaption><strong>Aplicativo próprio</strong> instalável no celular, sem loja; construído do zero, do banco de dados à interface.</figcaption>
+          <figcaption>os fluxos da minha operação — 50+ em produção</figcaption>
         </figure>
       </div>
     </div>
@@ -310,11 +296,22 @@ footer p{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(-
     </div>
   </section>
 
+  <!-- ============ O QUE EU CONSTRUO ============ -->
+  <section class="sec sec--construo" aria-labelledby="construo-t">
+    <div class="wrap">
+      <div class="cabeca reveal">
+        <p class="indice"><b>03</b></p>
+        <h2 id="construo-t">O que eu construo</h2>
+      </div>
+      <p class="construo__texto reveal">Atendimento que responde e qualifica (WhatsApp, voz) · processo que não depende de gente (cobrança, pedido, relatório, planilha) · integração entre os sistemas que você já usa e captura de dados de sites — e o painel para ver o que está parado.</p>
+    </div>
+  </section>
+
   <!-- ============ PACOTES ============ -->
   <section class="sec sec--pacotes" id="pacotes" aria-labelledby="pacotes-t">
     <div class="wrap">
       <div class="cabeca reveal">
-        <p class="indice"><b>03</b></p>
+        <p class="indice"><b>04</b></p>
         <h2 id="pacotes-t">Pacotes</h2>
       </div>
       <div class="pacotes__grid">
@@ -367,7 +364,7 @@ footer p{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(-
   <section class="banda garantia" aria-labelledby="garantia-t">
     <div class="wrap garantia__grid">
       <div class="reveal">
-        <p class="indice"><b>04</b></p>
+        <p class="indice"><b>05</b></p>
         <h2 id="garantia-t">Garantia</h2>
         <p class="garantia__big" aria-hidden="true">100% <em>de volta</em></p>
       </div>
@@ -379,7 +376,7 @@ footer p{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(-
   <section class="sec sec--agencia" aria-labelledby="agencia-t">
     <div class="wrap agencia__grid">
       <div class="agencia__falas reveal">
-        <p class="indice"><b>05</b></p>
+        <p class="indice"><b>06</b></p>
         <h2 id="agencia-t">Não é agência?</h2>
         <p class="agencia__p">Atendimento, cobrança, relatório e integração — o processo que hoje depende de alguém fazendo na mão.</p>
         <p class="agencia__p">Preço e prazo definidos antes de começar.</p>
@@ -401,7 +398,7 @@ footer p{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(-
   <section class="sec sec--objecoes" aria-labelledby="objecoes-t">
     <div class="wrap">
       <div class="cabeca reveal">
-        <p class="indice"><b>06</b></p>
+        <p class="indice"><b>07</b></p>
         <h2 id="objecoes-t">Objeções</h2>
       </div>
       <div class="objecoes">
@@ -428,7 +425,7 @@ footer p{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(-
   <!-- ============ CTA FINAL ============ -->
   <section class="banda final" aria-labelledby="final-t">
     <div class="wrap">
-      <p class="indice"><b>07</b></p>
+      <p class="indice"><b>08</b></p>
       <h2 id="final-t" class="reveal">Me manda 3 linhas do processo que trava.</h2>
       <p class="reveal">Respondo em 24h com o que dá para fazer, o prazo e o preço — antes de qualquer compromisso.</p>
       <a class="btn btn--claro reveal" id="cta-final" href="">
@@ -440,7 +437,7 @@ footer p{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(-
 
   <footer>
     <div class="wrap">
-      <p>Página feita por mim — 90,0 KB, sem rastreador.</p>
+      <p>Página feita por mim — 89,5 KB, sem rastreador.</p>
     </div>
   </footer>
 </main>
